@@ -91,42 +91,9 @@ image builder:
     "Launch wizard - Button: Launch":
       selectors:
         - '.imageBuilder #wizard-provisioning-review-next-button'
-    "Provision image wizard - Step: Account - Button: Next":
-      selectors:
-        - '{} [id="wizard-provisioning-account-next-button"]'
-    "Provision image wizard - Step: Account - Button: Previous":
-      selectors:
-        - '{} [id="wizard-provisioning-account-previous-button"]'
-    "Provision image wizard - Step: Account - Button: Cancel":
-      selectors:
-        - '{} [id="wizard-provisioning-account-cancel-button"]'
-    "Provision image wizard - Step: SSH - Button: Next":
-      selectors:
-        - '{} [id="wizard-provisioning-sshkey-next-button"]'
-    "Provision image wizard - Step: SSH - Button: Previous":
-      selectors:
-        - '{} [id="wizard-provisioning-sshkey-previous-button"]'
-    "Provision image wizard - Step: SSH - Button: Cancel":
-      selectors:
-        - '{} [id="wizard-provisioning-sshkey-cancel-button"]'
-    "Provision image wizard - Step: Review - Button: Next":
-      selectors:
-        - '{} [id="wizard-provisioning-review-next-button"]'
-    "Provision image wizard - Step: Review - Button: Previous":
-      selectors:
-        - '{} [id="wizard-provisioning-review-previous-button"]'
-    "Provision image wizard - Step: Review - Button: Cancel":
-      selectors:
-        - '{} [id="wizard-provisioning-review-cancel-button"]'
     "Images list - Button: Launch":
       selectors:
         - '{} .pf-m-link:contains("Launch")'
-    "Images list - Button: Launch an AWS Image":
-      selectors:
-        - '{} .pf-m-link:contains("Launch an AWS Image")'
-    "Images list - Button: Launch an Azure image":
-      selectors:
-        - '{} .pf-m-link:contains("Launch an Azure Image")'
     "Images list - Button: Build an Image with Custom Content":
       selectors:
         - '{} .pf-m-link:contains("Build an Image with Custom Content")'
@@ -139,13 +106,6 @@ image builder:
     "Blueprint list - Button: Build images":
       selectors:
         - '{} .pf-m-primary:contains("Build images")'
-    "Quickstart: Launch an AWS Image - Button: Let Red Hat contact you":
-      selectors:
-        - '{} #qs-ib-aws-launch-contact'
-    "Quickstart - Launch an Azure Image - Button: Let Red Hat contact you":
-      selectors:
-        - '{} #qs-ib-azure-launch-contact'
-    "Quickstart - Button: Build an Image with Custom Content - Button: Let Red Hat contact you":
       selectors:
         - '{} #qs-ib-custom-content-contact'
     "Create blueprint wizard - Step: Content - Button: Search other repositories":
